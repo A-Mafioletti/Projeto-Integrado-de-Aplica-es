@@ -9,5 +9,5 @@ Para facilitar a navegação, acesse os documentos estratégicos abaixo:
 * [Jornada do Usuário](docs/jornada_usuário.md)
 
 Informações de Entrega
-* **URL de Deploy:** [Insira seu link aqui]
+* **URL de Deploy:** [https://projeto-integrado-de-aplica-4xk9ktnpm.vercel.app/]
 * **Credenciais de Acesso:** Usuário: `admin@teste.com` | Senha: `teste123`
